@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Rubik", sans-serif;
+}
+@theme {
+  --color-main: #0b132a;
+  --color-reddish: #f53838;
+}
